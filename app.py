@@ -1,4 +1,9 @@
 from fastapi import FastAPI
+from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
+from pydantic import BaseModel
+from fastapi import Depends
+import jwt
+from datetime import datetime, timedelta
 
 app = FastAPI()
 
