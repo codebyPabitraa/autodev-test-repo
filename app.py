@@ -1,4 +1,10 @@
 from fastapi import FastAPI
+import uvicorn
+from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
+from fastapi import Depends
+from pydantic import BaseModel
+from jose import jwt
+from datetime import datetime, timedelta
 
 app = FastAPI()
 
