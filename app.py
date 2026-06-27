@@ -1,6 +1,11 @@
 from fastapi import FastAPI
+from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
+import jwt
+import uvicorn
 
 app = FastAPI()
+
+SECRET_KEY = "my_secret_key"
 
 @app.get("/")
 def root():
