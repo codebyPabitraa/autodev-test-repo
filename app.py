@@ -1,4 +1,6 @@
 from fastapi import FastAPI
+from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
+from jose import jwt
 
 app = FastAPI()
 
